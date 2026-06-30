@@ -1,0 +1,4 @@
+establish connection with mongoose
+create schema for mongodb
+create model
+perform CRUD operation
